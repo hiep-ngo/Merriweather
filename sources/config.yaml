@@ -1,6 +1,0 @@
-sources:
-  - Merriweather.glyphs
-  - Merriweather-Italic.glyphs
-includeSourceFixes: true
-autohintTTF: false
-outputDir: "../fonts"
